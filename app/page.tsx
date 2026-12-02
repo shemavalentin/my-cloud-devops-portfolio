@@ -88,7 +88,7 @@ export default function Home() {
             CLOUD · DEVOPS · SOFTWARE ENGINEERING
           </div>
 
-          <p className="eyebrow">HELLO, I'M VALENTIN SHEMA</p>
+          <p className="eyebrow">HELLO, I&apos;M VALENTIN SHEMA</p>
 
           <h1>
             Cloud Infrastructure
@@ -312,8 +312,8 @@ export default function Home() {
 
       {/* Contact */}
       <section className="contact-section container" id="contact">
-        <p className="section-label">LET'S CONNECT</p>
-        <h2>Let's build something<br />reliable together.</h2>
+        <p className="section-label">LET&apos;S CONNECT</p>
+        <h2>Let&apos;s build something<br />reliable together.</h2>
         <p>
           Open to engineering opportunities, meaningful collaborations
           and challenging cloud &amp; DevOps projects.

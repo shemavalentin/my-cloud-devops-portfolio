@@ -1,0 +1,46 @@
+
+name: Portfolio CI
+
+# Define when this workflow should execute
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+# Permissions required by this workflow
+permissions:
+  contents: read
+
+# Define the CI job
+jobs:
+  build-and-test:
+    name: Lint and Build
+    runs-on: ubuntu-latest
+
+    steps:
+      # Step 1: Get the repository source code
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Step 2: Set up Node.js
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      # Step 3: Install dependencies
+      - name: Install dependencies
+        run: npm ci
+
+      # Step 4: Run ESLint
+      - name: Run ESLint
+        run: npm run lint
+
+      # Step 5: Build Next.js application
+      - name: Build application
+        run: npm run build
