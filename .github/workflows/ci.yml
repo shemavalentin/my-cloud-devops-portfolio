@@ -1,7 +1,7 @@
 
 name: Portfolio CI
 
-# Define when this workflow should execute
+# Defining when this workflow should execute
 on:
   push:
     branches:
@@ -44,3 +44,7 @@ jobs:
       # Step 5: Build Next.js application
       - name: Build application
         run: npm run build
+
+      # Step 6: Build Docker image
+      - name: Build Docker image
+        run: docker build -t my-portfolio:${{ github.sha }} .
